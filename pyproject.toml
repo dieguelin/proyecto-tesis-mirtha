@@ -1,0 +1,22 @@
+[project]
+name = "trabajo-mirtha"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Diego",email = "correadiego09@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas (>=2.3.2,<3.0.0)",
+    "openpyxl (>=3.1.5,<4.0.0)",
+    "pingouin (>=0.5.5,<0.6.0)"
+]
+
+[tool.poetry]
+packages = [{include = "trabajo_mirtha", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
